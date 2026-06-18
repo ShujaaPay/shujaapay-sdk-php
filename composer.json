@@ -1,0 +1,13 @@
+{
+  "name": "shujaapay/shujaapay-sdk",
+  "description": "PHP SDK for the ShujaaPay B2B payments API",
+  "version": "1.0.0",
+  "require": {
+    "php": ">=7.4"
+  },
+  "autoload": {
+    "psr-4": {
+      "ShujaaPay\\": "src/"
+    }
+  }
+}
